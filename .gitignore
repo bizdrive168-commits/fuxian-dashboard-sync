@@ -1,0 +1,13 @@
+# Only the dashboard sync scripts are tracked here; everything else in automation/ stays out.
+/*
+!/.gitignore
+!/README-dashboard-sync.md
+!/shopee-dashboard-sync.py
+!/tiktok-dashboard-sync.py
+!/lazada-dashboard-sync.py
+!/facebook-dashboard-sync.py
+!/dashboard_chrome.py
+!/tiktok_dashboard_capture.js
+!/fb_sales_parser.py
+!/sync_security.py
+!/dashboard-launchd/
